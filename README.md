@@ -4,6 +4,7 @@ Public-facing legal + support pages for [Talkli](https://talkli.app).
 
 - [Privacy Policy](privacy.md)
 - [Support](support.md)
+- [Terms of Use](terms.md)
 
 Hosted via GitHub Pages.
 
