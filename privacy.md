@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Effective date:** 2026-08-04
-**Last updated:** 2026-11-17
+**Last updated:** 2026-12-01
 **Supersedes:** the version dated 2026-05-16
 
 This Privacy Policy describes how Mas Dinero Ventures LLC ("**we**," "**us**," or "**our**") handles information when you use Talkli (the "**App**") on iPhone or Android. We built Talkli around a single promise: **your voice, your video, your résumé — they stay on your phone**. This policy explains exactly what that means, exactly where its one exception is, and the small set of other things we receive.
@@ -192,7 +192,7 @@ You have the right to know what personal information is collected, the right to 
 
 ### Contact for privacy requests
 
-**Email:** privacy@talkli.app
+**Email:** support@masdineroventures.com
 We will respond within 30 days.
 
 ---
@@ -228,7 +228,7 @@ Each processor is bound by its own privacy commitments and by our agreements wit
 
 ## 7. Children
 
-Talkli is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, contact us at privacy@talkli.app and we will delete it.
+Talkli is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with personal information, contact us at support@masdineroventures.com and we will delete it.
 
 Children under 17 should obtain a parent's or guardian's permission before using Talkli.
 
@@ -272,11 +272,8 @@ We will never make a material change in a way that affects already-collected dat
 ## 12. Contact
 
 **Mas Dinero Ventures LLC**
-[YOUR BUSINESS ADDRESS — fill in before publishing]
-Email: privacy@talkli.app
-
-For general questions: hello@talkli.app
-For privacy or data requests: privacy@talkli.app
+Houston, Texas, USA
+Email: support@masdineroventures.com (general questions, and privacy or data requests)
 
 ---
 
