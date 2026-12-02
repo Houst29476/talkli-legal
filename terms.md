@@ -77,7 +77,7 @@ Automated scores and feedback can be wrong. Use your own judgment before you rel
 
 ## 8. Privacy
 
-Your use of the App is also governed by our [Privacy Policy](https://masdinero-site.vercel.app/privacy/).
+Your use of the App is also governed by our [Privacy Policy](https://houst29476.github.io/talkli-legal/privacy).
 
 ## 9. Disclaimer of warranties
 

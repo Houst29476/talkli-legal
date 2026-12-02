@@ -13,7 +13,6 @@ Public speaking + interview coach. Everything stays on your iPhone.
 
 ---
 
-For general inquiries: **hello@talkli.app**
-For privacy questions: **privacy@talkli.app**
+For general inquiries and privacy questions: **support@masdineroventures.com**
 
 © 2026 Mas Dinero Ventures LLC
