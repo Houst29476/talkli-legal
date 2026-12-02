@@ -46,11 +46,11 @@ Refunds are processed by Apple, not by us. Visit https://reportaproblem.apple.co
 
 **What's the difference between Talkli Pro Monthly and Annual?**
 
-Same features, different billing cadence. Annual is roughly 33% cheaper per month, billed once a year. You can switch between Monthly and Annual at any time via Settings → Subscriptions; Apple prorates the difference.
+Same features, different billing cadence. Annual is billed once a year at a lower price per month than Monthly; the store shows both prices before you confirm. You can switch between Monthly and Annual at any time in your App Store or Google Play subscription settings; the store prorates the difference.
 
 **Is the Resume Optimizer included with Pro?**
 
-Yes. Pro subscribers get the Resume Optimizer automatically — no separate purchase needed. The standalone $29 unlock is for users who don't want a subscription.
+Yes. Pro subscribers get the Resume Optimizer automatically — no separate purchase needed. The standalone one-time unlock is for users who don't want a subscription; its price is shown in the app.
 
 ---
 
@@ -171,7 +171,7 @@ Talkli ships updates regularly. To get them:
 
 ## Refund policy
 
-Refunds for Talkli purchases (subscriptions or one-time unlocks) are handled by Apple. See https://support.apple.com/en-us/HT204084 for Apple's refund policy and request process. We don't process refunds directly because we never see your payment info.
+Refunds for Talkli purchases (subscriptions or one-time unlocks) are handled by Apple or Google, not by us. iOS: https://support.apple.com/en-us/HT204084. Android: https://support.google.com/googleplay/answer/2479637. We don't process refunds directly because we never see your payment info.
 
 ---
 
